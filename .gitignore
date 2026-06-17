@@ -1,0 +1,17 @@
+@"
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+.env
+.env.*
+node_modules/
+"@ | Out-File -Encoding utf8 .gitignore
