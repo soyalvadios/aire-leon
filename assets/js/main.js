@@ -24,8 +24,8 @@ if (svcGrid) { svcGrid.innerHTML = services.map(function(s,i){ return '\n  <arti
 /* ---- FAQ ---- */
 var faqs = [
   {q:"¿Cuánto cuesta instalar un aire acondicionado?",a:"El precio depende del tipo de equipo, las toneladas/BTU, la distancia entre la unidad interior y exterior, la altura y la instalación eléctrica. Por eso damos una cotización aproximada por WhatsApp y confirmamos el precio final tras revisar los detalles."},
-  {q:"¿Dan servicio en Cuautitlán Izcalli?",a:"Sí. Cuautitlán Izcalli es nuestra zona principal de servicio para instalación, mantenimiento, reparación y reubicación."},
-  {q:"¿También atienden CDMX?",a:"Sí, atendemos CDMX y la zona metropolitana. Escríbenos tu colonia o municipio para confirmar la cobertura."},
+  {q:"¿Dan servicio en Naucalpan?",a:"Sí. Naucalpan y el Área Metropolitana es nuestra zona principal de servicio para instalación, mantenimiento, reparación y reubicación. También atendemos Cuautitlán Izcalli, CDMX y otros municipios."},
+  {q:"¿También atienden CDMX?",a:"Sí, atendemos CDMX y el Área Metropolitana. Escríbenos tu colonia o municipio para confirmar la cobertura."},
   {q:"¿Hacen mantenimiento de minisplit?",a:"Sí. Realizamos limpieza, revisión de gas, filtros y componentes para que tu minisplit enfríe correctamente y dure más."},
   {q:"¿Pueden reubicar mi aire acondicionado?",a:"Sí. Movemos tu equipo a otra habitación o zona y realizamos la instalación que requiera el nuevo punto."},
   {q:"¿Atienden oficinas y departamentos?",a:"Sí. Damos servicio a casas, departamentos, oficinas y locales comerciales."},
