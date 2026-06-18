@@ -71,6 +71,28 @@ document.querySelectorAll('[data-event]').forEach(function(el){
 });
 ```
 
+## Próximos pasos para conseguir clientes
+
+### Acciones prioritarias (costo cero)
+1. **Google Business Profile** — Crea o reclama tu ficha en google.com/business. Elige "Empresa con área de servicio", agrega Naucalpan y municipios. Completa todos los campos y sube fotos reales.
+2. **Google Search Console** — Registra `https://aireleon.com.mx/` y envía el `sitemap.xml`. Monitorea qué búsquedas te traen tráfico y qué posiciones tienes.
+3. **Fotos reales de trabajos** — Sube antes/después en Google Business y reemplaza los placeholders de galería en `index.html`. Usa WebP, ~150–250 KB por imagen.
+4. **Reseñas de clientes** — Pide a cada cliente satisfecho que deje reseña en Google: nombre + servicio + zona (ej. "Instalación de minisplit en Naucalpan, muy buen trabajo").
+5. **Páginas SEO por zona y servicio** (Fase 3) — Crea páginas dedicadas: `/instalacion-aire-acondicionado-naucalpan`, `/mantenimiento-minisplit-tlalnepantla`, etc. Los slugs ya están reservados en el sitemap.
+6. **Facebook** — Publica fotos de cada trabajo terminado (antes/después). El embed de la sección "Trabajos" se actualiza automáticamente si agregas publicaciones con foto a tu página.
+
+### Nota de producción — CSP de Nginx para embeds de Facebook
+Para que el iframe de Facebook cargue en producción, agrega `frame-src` en el encabezado `Content-Security-Policy` de Nginx:
+
+```nginx
+frame-src 'self' https://www.facebook.com;
+```
+
+Si el embed sigue sin cargar, revisa también `child-src`:
+```nginx
+child-src 'self' https://www.facebook.com;
+```
+
 ## Siguiente fase
 - Fase 2: Google Business Profile (negocio de área de servicio).
 - Fase 3: páginas SEO locales (migrar a Astro + Tailwind, ya hay slugs reservados en el sitemap).

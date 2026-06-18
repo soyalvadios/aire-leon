@@ -3,12 +3,12 @@ var waLink = function(msg) { return 'https://wa.me/' + WA + '?text=' + encodeURI
 
 /* ---- services ---- */
 var services = [
-  {t:"Instalación de aire acondicionado",d:"Montaje completo de tu equipo nuevo o existente, con instalación eléctrica y prueba final.",m:"Hola Aire León, quiero cotizar una INSTALACIÓN de aire acondicionado."},
-  {t:"Mantenimiento general",d:"Limpieza, revisión de gas, filtros y componentes para que tu equipo enfríe bien y dure más.",m:"Hola Aire León, quiero cotizar un MANTENIMIENTO de aire acondicionado."},
-  {t:"Reparación",d:"Diagnóstico y arreglo de fugas, fallas eléctricas, equipo que no enfría o no enciende.",m:"Hola Aire León, mi aire acondicionado tiene una falla y quiero cotizar una REPARACIÓN."},
-  {t:"Reubicación de equipo",d:"Movemos tu aire acondicionado a otra habitación o zona, con la instalación que requiera.",m:"Hola Aire León, quiero cotizar una REUBICACIÓN de mi aire acondicionado."},
-  {t:"Reemplazo de equipo",d:"Cambiamos tu equipo viejo por uno nuevo más eficiente, retirando el anterior.",m:"Hola Aire León, quiero cotizar el REEMPLAZO de mi equipo de aire acondicionado."},
-  {t:"Oficinas y departamentos",d:"Servicio para espacios de trabajo, locales y departamentos, según el tipo de inmueble.",m:"Hola Aire León, necesito servicio de aire acondicionado para OFICINA/DEPARTAMENTO."}
+  {t:"Instalación de aire acondicionado",d:"Montaje completo en Naucalpan y Área Metropolitana. Instalación eléctrica, carga de gas y prueba de funcionamiento incluidos.",m:"Hola Aire León, quiero cotizar una INSTALACIÓN de aire acondicionado."},
+  {t:"Mantenimiento de minisplit",d:"Limpieza profunda, revisión de gas, filtros y componentes para que tu minisplit enfríe mejor y dure más.",m:"Hola Aire León, quiero cotizar un MANTENIMIENTO de minisplit."},
+  {t:"Reparación de aire acondicionado",d:"Diagnóstico y reparación de fugas, fallas eléctricas, equipo que no enfría, hace ruido o no enciende.",m:"Hola Aire León, mi aire acondicionado tiene una falla y quiero cotizar una REPARACIÓN."},
+  {t:"Reubicación de equipo",d:"Movemos tu equipo a otra habitación o zona con la instalación completa que requiera el nuevo punto.",m:"Hola Aire León, quiero cotizar una REUBICACIÓN de mi aire acondicionado."},
+  {t:"Reemplazo de equipo",d:"Retiramos tu equipo viejo e instalamos uno nuevo más eficiente, con conexión eléctrica y prueba final.",m:"Hola Aire León, quiero cotizar el REEMPLAZO de mi equipo de aire acondicionado."},
+  {t:"Negocios, oficinas y comercios",d:"Instalación, mantenimiento y reparación para locales, oficinas y espacios comerciales en Naucalpan y CDMX.",m:"Hola Aire León, necesito servicio de aire acondicionado para NEGOCIO/OFICINA/LOCAL COMERCIAL."}
 ];
 var svcIcons = [
   '<path d="M3 7h18v6H3z"/><path d="M6 16q2 3 4 0M11 16q2 3 4 0"/>',
@@ -19,18 +19,20 @@ var svcIcons = [
   '<path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/>'
 ];
 var svcGrid = document.getElementById('svcGrid');
-if (svcGrid) { svcGrid.innerHTML = services.map(function(s,i){ return '\n  <article class="svc-card reveal">\n    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+svcIcons[i]+'</svg></div>\n    <h3>'+s.t+'</h3><p>'+s.d+'</p>\n    <a class="lnk" data-event="click_whatsapp_service" href="'+waLink(s.m)+'" target="_blank" rel="noopener noreferrer">Cotizar este servicio\n      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>\n  </article>'; }).join(''); }
+if (svcGrid) { svcGrid.innerHTML = services.map(function(s,i){ return '\n  <article class="svc-card reveal">\n    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+svcIcons[i]+'</svg></div>\n    <h3>'+s.t+'</h3><p>'+s.d+'</p>\n    <a class="lnk" data-event="click_whatsapp_service" href="'+waLink(s.m)+'" target="_blank" rel="noopener noreferrer">Cotizar por WhatsApp\n      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>\n  </article>'; }).join(''); }
 
 /* ---- FAQ ---- */
 var faqs = [
   {q:"¿Cuánto cuesta instalar un aire acondicionado?",a:"El precio depende del tipo de equipo, las toneladas/BTU, la distancia entre la unidad interior y exterior, la altura y la instalación eléctrica. Por eso damos una cotización aproximada por WhatsApp y confirmamos el precio final tras revisar los detalles."},
-  {q:"¿Dan servicio en Naucalpan?",a:"Sí. Naucalpan y el Área Metropolitana es nuestra zona principal de servicio para instalación, mantenimiento, reparación y reubicación. También atendemos Cuautitlán Izcalli, CDMX y otros municipios."},
+  {q:"¿Dan servicio en Naucalpan?",a:"Sí. Naucalpan es nuestra zona principal de operación. Atendemos instalación, mantenimiento, reparación y reubicación de aire acondicionado en todo Naucalpan y el Área Metropolitana."},
   {q:"¿También atienden CDMX?",a:"Sí, atendemos CDMX y el Área Metropolitana. Escríbenos tu colonia o municipio para confirmar la cobertura."},
-  {q:"¿Hacen mantenimiento de minisplit?",a:"Sí. Realizamos limpieza, revisión de gas, filtros y componentes para que tu minisplit enfríe correctamente y dure más."},
-  {q:"¿Pueden reubicar mi aire acondicionado?",a:"Sí. Movemos tu equipo a otra habitación o zona y realizamos la instalación que requiera el nuevo punto."},
-  {q:"¿Atienden oficinas y departamentos?",a:"Sí. Damos servicio a casas, departamentos, oficinas y locales comerciales."},
+  {q:"¿Hacen mantenimiento de minisplit?",a:"Sí. Realizamos limpieza profunda, revisión de gas, filtros y componentes para que tu minisplit enfríe correctamente y dure más."},
+  {q:"¿Mi minisplit no enfría bien, qué puede ser?",a:"Lo más común es que necesite mantenimiento (limpieza y recarga de gas) o tenga una fuga o falla eléctrica. Escríbenos por WhatsApp con los síntomas y te orientamos para saber si requiere mantenimiento o reparación antes de agendar."},
+  {q:"¿Qué tan rápido responden por WhatsApp?",a:"Respondemos en minutos durante nuestro horario de lunes a sábado de 8:00 a 19:00 h. Te damos orientación y cotización aproximada el mismo día que nos contactas."},
+  {q:"¿Atienden oficinas y negocios?",a:"Sí. Damos servicio a casas, departamentos, oficinas, locales comerciales y negocios en Naucalpan y Área Metropolitana."},
   {q:"¿La cotización por WhatsApp tiene costo?",a:"No. La orientación y cotización aproximada por WhatsApp son gratis. El costo aplica al servicio que decidas realizar."},
-  {q:"¿Qué datos necesito enviar para cotizar?",a:"Ayuda mucho indicar el tipo de servicio, tu ubicación, el tipo de inmueble, si ya tienes equipo, la cantidad de equipos y, si puedes, una foto del área."}
+  {q:"¿Pueden reubicar mi aire acondicionado?",a:"Sí. Movemos tu equipo a otra habitación o zona y realizamos la instalación completa que requiera el nuevo punto."},
+  {q:"¿Qué datos necesito enviar para cotizar?",a:"Ayuda mucho indicar el tipo de servicio, tu ubicación (colonia o municipio), el tipo de inmueble, si ya tienes equipo, la cantidad de equipos y, si puedes, una foto del área."}
 ];
 var faqList = document.getElementById('faqList');
 if (faqList) { faqList.innerHTML = faqs.map(function(f,i){ return '\n  <div class="faq-item reveal">\n    <button class="faq-q" aria-expanded="false" aria-controls="fa'+i+'">'+f.q+'\n      <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>\n    <div class="faq-a" id="fa'+i+'"><p>'+f.a+'</p></div>\n  </div>'; }).join(''); }
