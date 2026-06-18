@@ -64,17 +64,17 @@ add_header X-Frame-Options "SAMEORIGIN" always;
 add_header Referrer-Policy "strict-origin-when-cross-origin" always;
 add_header Permissions-Policy "camera=(), microphone=(), geolocation=(), interest-cohort=()" always;
 
-# CSP — permite self, Google Fonts, wa.me, facebook.com
+# CSP — permite self, Google Fonts, wa.me, facebook.com, GA4
 add_header Content-Security-Policy
     "default-src 'self';
      style-src 'self' https://fonts.googleapis.com;
      font-src 'self' https://fonts.gstatic.com;
      img-src 'self' data:;
-     connect-src 'self' https://wa.me https://api.whatsapp.com;
-     frame-src 'self' https://wa.me;
+     connect-src 'self' https://wa.me https://api.whatsapp.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com;
+     frame-src 'self' https://wa.me https://www.facebook.com https://web.facebook.com;
      form-action 'self';
      base-uri 'self';
-     script-src 'self';
+     script-src 'self' https://*.googletagmanager.com;
      upgrade-insecure-requests;
     " always;
 
