@@ -1,42 +1,40 @@
-# ❄️ Aire León — Tu página web, tu mejor vendedor
+# ❄️ Aire León — Página web para el cliente
 
-> Tu negocio debería trabajar para ti incluso mientras duermes. 🌙
+> La página web de **Aire León**, servicio de aire acondicionado en Naucalpan y Área Metropolitana.
 
-¿Sabías que todos los días cientos de personas en Naucalpan y el Área Metropolitana buscan en su teléfono "instalación de aire acondicionado", "mantenimiento de minisplit" o "reparación de clima"? 🥵
+Esta web es el escaparate digital del cliente. Muestra sus servicios, sus zonas de atención y —lo más importante— convierte cada visita en un mensaje directo por WhatsApp. 💬
 
-Esta página es la respuesta a esa búsqueda. Es **tu escaparate digital abierto las 24 horas**, que le dice al cliente justo lo que quiere escuchar: *estás cerca, respondes rápido y cotizas gratis.* 🚀
+## 🌟 ¿Qué hace esta página por el negocio?
 
-## ✨ Tener tu propia página no es un lujo, es una ventaja
+- 🥇 **Le da una imagen profesional.** El cliente se ve serio y confiable desde el primer vistazo.
+- 📱 **Funciona perfecto en el celular.** La mayoría de la gente busca servicios desde el teléfono.
+- 💬 **Convierte visitas en cotizaciones.** Con un toque, la persona escribe directo por WhatsApp, sin complicaciones.
+- 🗺️ **Lo posiciona en su zona.** Cuando alguien busca "aire acondicionado en Naucalpan", ahí aparece.
+- ⏰ **Trabaja 24/7.** La página no descansa: presenta los servicios incluso cuando nadie está atendiendo.
+- 🔍 **Se encuentra en Google.** Está pensada para que los buscadores la muestren a quien la necesita.
 
-- 📱 **Te encuentran cuando te buscan.** Quien necesita un técnico ya no abre el directorio: busca desde su celular.
-- 💬 **Cada visita se convierte en un mensaje.** Con un toque, el cliente te escribe directo por WhatsApp con todo listo.
-- ⭐ **Te ves profesional.** Una página propia inspira más confianza que un perfil suelto en redes.
-- 🕐 **Trabaja por ti 24/7.** Mientras estás instalando, tu página sigue presentando tus servicios.
-- 🗺️ **Te posiciona en tu zona.** Aparece cuando alguien busca servicio en Naucalpan, CDMX y alrededores.
-
-## 🛠️ Lo que ofreces
+## 🛠️ Los servicios que muestra
 
 - 🧊 **Instalación** de aires acondicionados y minisplit
 - 🧼 **Mantenimiento** para que enfríen mejor y duren más
 - 🔧 **Reparación** de equipos que no enfrían, tiran agua o hacen ruido
 - 🚚 **Reubicación** y **reemplazo** de equipos
-- 🏢 Atención para casas, departamentos, oficinas y negocios
+- 🏢 Atención a casas, departamentos, oficinas y negocios
 
-## 📍 Dónde te encuentran
+## 📍 Zonas de atención
 
 Naucalpan, CDMX, Tlalnepantla, Atizapán, Cuautitlán Izcalli y todo el Área Metropolitana. 🗺️
 
-## 💚 Así de fácil es ganar clientes
+## 💚 Así le consigue clientes
 
-1. El cliente entra y ve lo que haces. 👀
-2. Arma su cotización en 1 minuto. ⏱️
-3. Te llega un mensaje directo a tu WhatsApp. 📲
-4. Tú respondes, cierras el trabajo y listo. ✅
+1. Alguien busca un técnico de clima cerca. 🔍
+2. Encuentra la página y ve los servicios. 👀
+3. Arma su cotización en 1 minuto. ⏱️
+4. Le llega un mensaje directo al WhatsApp del negocio. 📲
+5. ¡Cliente nuevo, sin pagar publicidad! 🎉
 
-## 🙌 Tu página, tu marca
+## 🙌 Por qué vale la pena tener página propia
 
-Esta es tu casa en internet: un lugar propio, que nadie te puede quitar y que crece contigo. Cada visita, cada mensaje y cada cliente que llega por aquí es un paso más para que tu negocio se vea **tan profesional como tu trabajo**. 💪
+Las redes sociales se prestan; la página web es de uno. Es un activo del negocio que da confianza, genera clientes y crece con el tiempo. Con una página como esta, el cliente deja de depender del boca a boca y deja que la gente lo encuentre sola.
 
-**¿Listo para que tus clientes te encuentren sin buscarte?** Escríbenos y lo hacemos realidad. 💬
-
-📞 **55 5964 5322** · 💚 [WhatsApp](https://wa.me/525559645322) · 🌐 [aireleon.com.mx](https://aireleon.com.mx)
+📞 **55 5964 5322** · 💬 [WhatsApp](https://wa.me/525559645322) · 🌐 [aireleon.com.mx](https://aireleon.com.mx)
