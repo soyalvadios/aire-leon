@@ -37,4 +37,4 @@ Naucalpan, CDMX, Tlalnepantla, Atizapán, Cuautitlán Izcalli y todo el Área Me
 
 Las redes sociales se prestan; la página web es de uno. Es un activo del negocio que da confianza, genera clientes y crece con el tiempo. Con una página como esta, el cliente deja de depender del boca a boca y deja que la gente lo encuentre sola.
 
-📞 **55 5964 5322** · 💬 [WhatsApp](https://wa.me/525559645322) · 🌐 [aireleon.com.mx](https://aireleon.com.mx)
+🌐 [aireleon.com.mx](https://aireleon.com.mx)
