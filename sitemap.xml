@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aireleon.com.mx/</loc><changefreq>weekly</changefreq><priority>1.0</priority><lastmod>2026-06-18</lastmod></url>
-  <!-- Páginas SEO locales (Fase 3) — descomenta cuando existan -->
-  <!-- <url><loc>https://aireleon.com.mx/instalacion-aire-acondicionado-naucalpan</loc></url> -->
-  <!-- <url><loc>https://aireleon.com.mx/mantenimiento-aire-acondicionado-naucalpan</loc></url> -->
-  <!-- <url><loc>https://aireleon.com.mx/reparacion-aire-acondicionado-cdmx</loc></url> -->
-  <!-- <url><loc>https://aireleon.com.mx/reubicacion-aire-acondicionado</loc></url> -->
-  <!-- <url><loc>https://aireleon.com.mx/aire-acondicionado-para-departamentos-cdmx</loc></url> -->
-  <!-- <url><loc>https://aireleon.com.mx/servicio-aire-acondicionado-area-metropolitana</loc></url> -->
+  <url><loc>https://aireleon.com.mx/</loc><changefreq>weekly</changefreq><priority>1.0</priority><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://aireleon.com.mx/instalacion-aire-acondicionado-naucalpan</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://aireleon.com.mx/mantenimiento-aire-acondicionado-naucalpan</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://aireleon.com.mx/reparacion-aire-acondicionado-cdmx</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://aireleon.com.mx/reubicacion-aire-acondicionado</loc><changefreq>monthly</changefreq><priority>0.7</priority><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://aireleon.com.mx/aire-acondicionado-para-departamentos-cdmx</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://aireleon.com.mx/servicio-aire-acondicionado-area-metropolitana</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-12-09</lastmod></url>
 </urlset>
