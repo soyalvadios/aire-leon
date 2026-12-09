@@ -236,3 +236,19 @@ footer a:hover{color:#fff}
   .quote-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:start}
   .quote .sec-head{margin-bottom:0}
 }
+/* takeaways / TL;DR */
+.takeaway-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;box-shadow:var(--shadow-sm)}
+.takeaway-card .eyebrow{margin-bottom:4px}
+.takeaway-card h2{font-size:clamp(1.5rem,5vw,2rem);font-weight:700;color:var(--navy);margin-bottom:16px}
+.takeaways{list-style:none;margin:0 0 22px;display:grid;gap:12px}
+.takeaways li{display:flex;gap:.6em;align-items:flex-start;color:var(--slate);font-size:.98rem}
+.takeaways li::before{content:"✓";flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--sky-soft);color:var(--blue);font-weight:700;font-size:.8rem;margin-top:2px}
+.takeaways strong{color:var(--navy)}
+@media(min-width:760px){
+  .takeaways{grid-template-columns:1fr 1fr}
+}
+/* share button */
+.share-row{margin-top:1.4rem}
+.share-btn{background:transparent;color:#d6e4ff;border:1.5px solid rgba(255,255,255,.45)}
+.share-btn:hover{border-color:#fff;color:#fff}
+.share-btn svg{width:1.15em;height:1.15em}

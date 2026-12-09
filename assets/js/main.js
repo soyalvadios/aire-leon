@@ -105,3 +105,24 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 
 var yearEl = document.getElementById('year');
 if (yearEl) { yearEl.textContent = new Date().getFullYear(); }
+
+/* ---- share button ---- */
+var shareBtn = document.getElementById('shareBtn');
+if (shareBtn) {
+  shareBtn.addEventListener('click', function(){
+    var shareUrl = 'https://aireleon.com.mx/';
+    var shareTitle = 'Aire León — Aire acondicionado en Naucalpan';
+    var shareText = 'Instalación, mantenimiento y reparación de aire acondicionado en Naucalpan y Área Metropolitana. Cotiza gratis por WhatsApp.';
+    if (navigator.share) {
+      navigator.share({title: shareTitle, text: shareText, url: shareUrl}).catch(function(){});
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(shareUrl).then(function(){
+        alert('Enlace copiado al portapapeles');
+      }, function(){
+        window.prompt('Copia este enlace:', shareUrl);
+      });
+    } else {
+      window.prompt('Copia este enlace:', shareUrl);
+    }
+  });
+}
